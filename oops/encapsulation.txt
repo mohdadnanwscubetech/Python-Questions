@@ -2,4 +2,4 @@ Design a class Library that manages a list of books. Add methods to add_book(), 
 
 
 
-Design a class User with a private attribute __password. Add a method check_password() and update_password().
+Design a class User with a private attribute __password. Add a method check_password() and update password().
